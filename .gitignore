@@ -1,0 +1,9 @@
+build/
+*.o
+*.log
+*.elf
+*.bin
+*.hex
+*.map
+*.swp
+*.tmp
